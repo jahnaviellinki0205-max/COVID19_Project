@@ -1,0 +1,16 @@
+Patient_ID,Age,Gender,Fever,Cough,Breathing_Problem,Diabetes,Blood_Pressure,Heart_Disease,COVID_Result
+P001,25,Male,Yes,Yes,No,No,Normal,No,Positive
+P002,40,Female,Yes,No,No,Yes,High,No,Positive
+P003,32,Male,No,Yes,No,No,Normal,No,Negative
+P004,55,Female,Yes,Yes,Yes,Yes,High,Yes,Positive
+P005,28,Male,No,No,No,No,Normal,No,Negative
+P006,60,Female,Yes,Yes,Yes,Yes,High,Yes,Positive
+P007,45,Male,Yes,No,Yes,No,High,No,Positive
+P008,38,Female,No,Yes,No,No,Normal,No,Negative
+P009,50,Male,Yes,Yes,Yes,Yes,High,Yes,Positive
+P010,22,Female,No,No,No,No,Normal,No,Negative
+P011,36,Male,Yes,Yes,No,No,Normal,No,Positive
+P012,48,Female,Yes,No,Yes,Yes,High,No,Positive
+P013,29,Male,No,Yes,No,No,Normal,No,Negative
+P014,65,Female,Yes,Yes,Yes,Yes,High,Yes,Positive
+P015,41,Male,No,No,No,No,Normal,No,Negative
